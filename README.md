@@ -137,5 +137,7 @@ To run this notebook and reproduce the experiments locally on your machine:
 
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/Stock-Price-Prediction-PyTorch.git](https://github.com/YOUR-USERNAME/Stock-Price-Prediction-PyTorch.git)
+   git clone https://github.com/batinbugraaltun-dev/Stock-Price-Prediction-PyTorch
    cd Stock-Price-Prediction-PyTorch
+   
+ 
