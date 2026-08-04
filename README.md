@@ -140,4 +140,8 @@ To run this notebook and reproduce the experiments locally on your machine:
    git clone https://github.com/batinbugraaltun-dev/Stock-Price-Prediction-PyTorch
    cd Stock-Price-Prediction-PyTorch
    
- 
+ # Presentation
+
+The presentation video exceeds GitHub's file size limit and is available here:
+
+https://youtu.be/QVTKu7234dY?si=_KUYv7flmAGCIsBd
